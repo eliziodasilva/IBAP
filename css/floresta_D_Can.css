@@ -1,0 +1,177 @@
+.Exame{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+.cabecalho{
+
+	height: 700px;
+	width: 1500px;
+	background-image: url(../img/imagem7.jpg);
+	background-position: center bottom;
+	background-size: cover; 
+	border-top: 1px solid transparent ;
+	
+	}
+
+
+
+
+  h1{
+ 	text-align: center;
+	text-transform:uppercase ;
+	text-shadow:3px 3px 1px black;
+	font-size:56px;
+	color: yellow;
+	margin-top: 190px;
+
+}
+
+
+ h2{
+ 	text-align: center;
+ 	text-shadow: 4px 5px 6px black;
+ 	font-size: 20px;
+ 	color: yellow;
+ }
+ h3{
+ 	text-align: center;
+ 	text-shadow: 4px 5px 6px black;
+ 	font-size: 20px;
+ 	color: yellow;
+ }
+ 
+ h4{
+ 	text-align: center;
+ 	text-shadow: 4px 5px 6px black;
+ 	font-size: 20px;
+ 	color: yellow;
+ }
+
+ body{
+ 	font-family: arial	sans-serif;
+ 	font-size: 25px;
+text-align: center ;
+ 	margin-left: 50px;
+ 	color: 	yellow	;
+
+ }
+
+
+
+
+  ul {
+    margin-left: 1100px;
+    margin-top: 10px;
+    
+    
+    
+    }
+
+li{
+
+	list-style: none;
+	display: inline-block;
+	border: 1px solid black;
+	border-top: 2px solid transparent ;
+	border-radius:   20px  50px;
+	background-color: black;
+	padding: 8px;
+
+
+}
+
+ ul li a{
+	font-size: 20px;
+	text-decoration: none;
+	color: yellow	;
+
+	
+}
+
+.imagem{
+	background-image: url(../img/imagem4.jpg);
+	background-size: 800px;
+	height: 1200px;
+	width: 1200px;
+
+}
+
+.video{
+	
+	width: 290px;
+	height: 290px;
+
+}
+
+
+
+
+.conteudo{
+	background-color: black;
+	height: 1200px;
+	width: 1500px;
+	border-top: 1px solid black;
+
+}
+
+
+
+ .box{ 
+ 	height:0 auto;
+ 	widith:0;
+ 	float:left;
+ 	margin: 5px;
+ 	margin-left: 10px;
+
+  }
+
+
+.box img{ 
+ 	float: left;
+ 	margin: 5px;
+ 	float-lefte:17px;
+
+  }
+  
+.boxh p{  
+ 	text-align: justify;
+
+  }
+
+.box h3{ 
+ 	
+ 	text-align: center;
+
+  }
+
+  .oscar{
+  	display: flex;
+  	text-decoration: none;
+  	
+  }
+
+
+
+ video{
+
+ 	float: left;
+ 	margin-top: -63px;
+ 	float-lefte:67px;
+ 	
+
+  }
+  
+
+
+.rodape{
+	background-color: darkslategrey;
+	height: 400px;
+	width: 1500px;
+	color: yellow ;
+	border-top: 1px solid black;
+
+	 }
+
+ 
